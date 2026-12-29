@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "gameId": "xgzv0m5fowg5",
-  "title": "無題のゲーム",
+  "title": "一発！テーブルクロス引き",
   "versionId": "0eda83ec-3059-451f-bcf8-cca93c126564",
-  "snapshotAt": "2026-12-29T04:51:45.200Z",
+  "snapshotAt": "2026-12-29T04:53:23.844Z",
   "playUrl": "https://gcn-play.com/play/xgzv0m5fowg5",
   "files": [
     {
       "path": "README.md",
       "mime": "text/markdown; charset=utf-8",
-      "bytes": 1868,
-      "sha256": "eddf4a187ff247a79418bdc11f06e0d48973460f5b0b8869937f7eace4fcbd75"
+      "bytes": 1886,
+      "sha256": "131bf29c1e113aa9014c9ba06069db2a56ea50c5935dd5616b694d3573876e8f"
     },
     {
       "path": "index.html",

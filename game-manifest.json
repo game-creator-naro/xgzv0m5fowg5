@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "gameId": "xgzv0m5fowg5",
+  "title": "無題のゲーム",
+  "versionId": "0eda83ec-3059-451f-bcf8-cca93c126564",
+  "snapshotAt": "2026-12-29T04:51:45.200Z",
+  "playUrl": "https://gcn-play.com/play/xgzv0m5fowg5",
+  "files": [
+    {
+      "path": "README.md",
+      "mime": "text/markdown; charset=utf-8",
+      "bytes": 1868,
+      "sha256": "eddf4a187ff247a79418bdc11f06e0d48973460f5b0b8869937f7eace4fcbd75"
+    },
+    {
+      "path": "index.html",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 3864205,
+      "sha256": "15a7b58cd52429c82d40cc0410f8d2356e698f8d3ca63debc8ed49916ffa09f1"
+    },
+    {
+      "path": "assets/images/cloche.png",
+      "mime": "image/png",
+      "bytes": 340960,
+      "sha256": "63db689f40a2a88f3b78f81c4efe3dc9fed7f15d0c313e153ab87078a73a7946"
+    },
+    {
+      "path": "assets/music/show.wav",
+      "mime": "audio/wav",
+      "bytes": 1323044,
+      "sha256": "a0b89b8c227ddd4b00f54ee3566d596260caa4d3e1dca6ffea56d49c134dc99c"
+    },
+    {
+      "path": "assets/sfx/bravo.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 29325,
+      "sha256": "704104026c81c0b1566711058aca351bf749e506854732dcae8ca41246822c9a"
+    },
+    {
+      "path": "assets/sfx/cheer.wav",
+      "mime": "audio/wav",
+      "bytes": 352878,
+      "sha256": "811117c00ffc01b9e8fb28ce397da05ecf70b4ab1915b688e4c2db6abe5a02c5"
+    },
+    {
+      "path": "assets/sfx/cloth.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "b69176a9676ac4ccbf350504084d07968fd7456f9eefb4521584b74192c0986a"
+    },
+    {
+      "path": "assets/sfx/oops.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 25005,
+      "sha256": "b7a6a44e4434eced675066d88ab8acf3b00b39e50d70c383437374df94ebce2a"
+    },
+    {
+      "path": "assets/sfx/sigh.wav",
+      "mime": "audio/wav",
+      "bytes": 352878,
+      "sha256": "bf5911bc577644590a12c9c6f88b4fbc8a926ff8a610009e64f6d0919fe36d12"
+    },
+    {
+      "path": "assets/sfx/smash.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "69698ee49feca01fc99d6a16c7f9549a980cc4c0e3c0704a6b69fee5c1ebc0cf"
+    }
+  ],
+  "skipped": []
+}
